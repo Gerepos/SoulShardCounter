@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: Seelensplitter
+## Notes: Warlock: small movable window showing your Soul Shard count, colored by amount and free bag space.
+## Notes-deDE: Hexenmeister: kleines Fenster mit Seelensplitter-Anzahl (rot/gruen/gelb je nach Menge und freien Taschenplaetzen).
+## Author: Manuel Gerke
+## Version: 0.3.0
+## IconTexture: Interface\Icons\INV_Misc_Gem_Amethyst_02
+## X-License: MIT
+## X-Curse-Project-ID: 1883774
+## SavedVariables: SeelensplitterDB
+
+Seelensplitter.lua
