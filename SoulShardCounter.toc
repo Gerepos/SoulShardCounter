@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: Soul Shard Counter
+## Title-deDE: Seelensplitter
+## Notes: Warlock: small movable window showing your Soul Shard count, colored by amount and free bag space.
+## Notes-deDE: Hexenmeister: kleines, verschiebbares Fenster mit der Anzahl deiner Seelensplitter, farbig je nach Menge und freien Taschenplätzen.
+## Author: Manuel Gerke
+## Version: 0.4.0
+## IconTexture: Interface\Icons\INV_Misc_Gem_Amethyst_02
+## X-License: MIT
+## X-Curse-Project-ID: 1883774
+## SavedVariables: SoulShardCounterDB
+
+Locales.lua
+SoulShardCounter.lua
