@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 16001, 16002
 ## Title: Soul Shard Counter
 ## Title-deDE: Seelensplitter
 ## Notes: Warlock: small movable window showing your Soul Shard count, colored by amount and free bag space.
